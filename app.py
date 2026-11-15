@@ -60,7 +60,6 @@ if page == "Participants list":
 
 elif page == "Prediction":
     st.subheader("Player's Performance Prediction")
-
     # Initialize session state for player name and event name
     if 'player_name' not in st.session_state:
         st.session_state['player_name'] = ''
