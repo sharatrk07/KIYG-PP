@@ -1,5 +1,2 @@
-pandas
-matplotlib
-scikit-learn
-seaborn
-streamlit
+streamlit>=1.50
+pandas>=2.2
