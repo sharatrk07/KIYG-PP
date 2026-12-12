@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Streamlit secrets and local data
+.streamlit/secrets.toml
+.env
+
+# Raw source documents (kept locally, not in the repo)
+*.pages
+*.numbers
+*.docx
+*.xlsx
+
+# OS files
+.DS_Store
