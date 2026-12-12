@@ -2,6 +2,8 @@
 
 An interactive dashboard for the medal list of the Khelo India Winter Games 2024. Look up any medal winner, see who stood on the podium in every event, and compare states and teams.
 
+**Live app:** https://khelo-india-winter-games-2024.streamlit.app
+
 ![Overview](docs/overview.jpg)
 
 ## Features
