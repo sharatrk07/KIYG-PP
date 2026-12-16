@@ -1,6 +1,6 @@
 """Khelo India Winter Games 2024: medal explorer."""
-from pathlib import Path
 
+from pathlib import Path
 import streamlit as st
 
 from views import athletes, events, overview, teams
